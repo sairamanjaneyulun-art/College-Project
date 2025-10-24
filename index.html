@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+           <title>Market Billing System</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+    
+    <body>
+    <div class="container">
+        <h1>Supermarket Billing System</h1>
+        <div class="input-section">
+            <div class="search-box">
+                <input type="text" id="productSearch" placeholder="Search product or use voice...">
+                <button id="voiceBtn" title="Voice Input"><svg width="20" height="20" viewBox="0 0 24 24"><path fill="#fff" d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.91-7.91C17.65 5.43 16.93 5 16 5v-.5C16 3.67 16.67 3 17.5 3S19 3.67 19 4.5V5c-.93 0-1.65.43-1.91 1.09zM7.09 6.09C6.35 5.43 5.63 5 4.7 5v-.5C4.7 3.67 5.37 3 6.2 3s1.5.67 1.5 1.5V5c-.63 0-1.35.43-1.61 1.09zM12 16c-2.76 0-5-2.24-5-5H5v5c0 3.87 3.13 7 7 7s7-3.13 7-7v-5h-2c0 2.76-2.24 5-5 5z"/></svg></button>
+                <div class="suggestions" id="suggestions"></div>
+            </div>
+            <input type="number" id="quantity" placeholder="Quantity" min="1">
+            <button id="addItem">Add Item</button>
+        </div>
+        <table id="cartTable">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Quantity</th>
+                    <th>Total</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cartBody"></tbody>
+        </table>
+        <div class="total-section">
+            <p>Subtotal: $<span id="subtotal">0.00</span></p>
+            <p>Tax (8%): $<span id="tax">0.00</span></p>
+            <p>Total: $<span id="total">0.00</span></p>
+        </div>
+        <button id="generateBill">Generate Bill</button>
+        <div id="billHistory">
+            <h2>Bill History</h2>
+            <div id="historyList"></div>
+        </div>
+    </div>
+        
+        <script src="app.js"></script>
+
+    </body>
+</html>
